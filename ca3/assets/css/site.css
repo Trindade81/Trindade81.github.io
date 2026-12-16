@@ -112,3 +112,40 @@ nav .brand {
   nav .brand { flex-basis: 100%; }
   nav { column-gap: .5rem; }
 }
+
+.home-hero {
+  display: grid;
+  align-items: center;
+  gap: clamp(2rem, 5vw, 4rem);
+}
+
+.hero-intro { color: var(--muted); }
+
+.hero-action {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: .5rem;
+  padding-inline: 1rem;
+  border-radius: .5rem;
+  background: var(--link);
+  color: var(--background);
+  font-weight: 700;
+}
+
+.hero-action:hover {
+  background: var(--text);
+  color: var(--background);
+}
+
+.hero-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+}
+
+@media (min-width: 52rem) {
+  .home-hero { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); }
+}
