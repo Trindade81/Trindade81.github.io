@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.65;
+}
+
+nav, main, footer {
+  width: min(100% - 2rem, 66rem);
+  margin-inline: auto;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+  padding-block: 1rem;
+}
+
+nav a { padding: .5rem; }
+nav a[aria-current="page"] { font-weight: 700; }
+main { padding-block: 2rem 4rem; }
+footer { border-top: 1px solid; }
+.skip { position: absolute; transform: translateY(-150%); }
+.skip:focus { transform: none; }
