@@ -95,3 +95,20 @@ footer { border-top: 1px solid var(--border); }
 }
 
 .skip:focus { transform: none; }
+
+nav .brand {
+  gap: .625rem;
+  margin-inline-end: auto;
+  padding-inline-start: 0;
+  color: var(--text);
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.brand img { flex: none; }
+
+@media (max-width: 36rem) {
+  nav .brand { flex-basis: 100%; }
+  nav { column-gap: .5rem; }
+}
