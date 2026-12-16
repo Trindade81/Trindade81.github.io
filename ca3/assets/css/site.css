@@ -149,3 +149,11 @@ nav .brand {
 @media (min-width: 52rem) {
   .home-hero { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); }
 }
+
+.hero-figure { margin: 0; }
+
+.hero-figure figcaption {
+  margin-top: .5rem;
+  color: var(--muted);
+  font-size: .875rem;
+}
