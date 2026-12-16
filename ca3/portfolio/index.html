@@ -36,7 +36,14 @@
     <section aria-labelledby="santry-soc">
       <h2 id="santry-soc">Santry SOC</h2>
       <p>I built a home Security Operations Centre (SOC) to practise network and host monitoring, alert triage and incident reporting.</p>
-      <p>The lab combines Suricata on a Raspberry Pi with Wazuh on Proxmox. I use network alerts and host logs to investigate incidents and document what each sensor can detect.</p>
+      <h3>Lab components</h3>
+      <ul>
+        <li><strong>Compute and virtualisation:</strong> A Fedora desktop with Proxmox on a separate disk hosts Windows 11 and Kali Linux virtual machines.</li>
+        <li><strong>Network monitoring:</strong> Suricata runs as a passive intrusion detection system on a Raspberry Pi 5. A TP-Link TL-SG108E managed switch mirrors traffic to the sensor.</li>
+        <li><strong>SIEM and remote access:</strong> Wazuh runs on an Ubuntu 24.04 cloud VPS. I access it over a private Tailscale network.</li>
+        <li><strong>Detection testing:</strong> A separate Kali Linux laptop simulates security events within the lab. My incident reports and playbooks include INC-0001, an investigation of SSH brute-force activity.</li>
+        <li><strong>Dashboard:</strong> A customised Santry SOC dashboard based on a purchased template currently displays simulated data.</li>
+      </ul>
       <p><a href="https://github.com/Trindade81/santry-soc">View Santry SOC on GitHub</a></p>
     </section>
     <section><h2>Cyber security</h2><p>Security monitoring, incident triage and defensive practices.</p><h2>Networking</h2><p>Network design, addressing and connectivity.</p><h2>Front-end development</h2><p>Accessible web pages built with HTML and CSS.</p></section>
