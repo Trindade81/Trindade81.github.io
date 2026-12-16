@@ -1,10 +1,26 @@
+:root {
+  color-scheme: dark;
+  --background: #0b1220;
+  --surface: #131f31;
+  --text: #edf4fa;
+  --muted: #a9bacc;
+  --link: #53d9c2;
+  --focus: #f4bf66;
+  --border: #52657e;
+}
+
 * { box-sizing: border-box; }
 
 body {
   margin: 0;
-  font-family: system-ui, sans-serif;
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--text);
+  font-family: Inter, system-ui, sans-serif;
   line-height: 1.65;
 }
+
+header { background: var(--surface); }
 
 nav, main, footer {
   width: min(100% - 2rem, 66rem);
@@ -15,12 +31,67 @@ nav {
   display: flex;
   flex-wrap: wrap;
   gap: .25rem 1rem;
-  padding-block: 1rem;
+  padding-block: .75rem;
 }
 
-nav a { padding: .5rem; }
+a { color: var(--link); }
+a:hover { color: var(--text); }
+
+nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: .5rem;
+  text-decoration: none;
+}
+
+nav a:hover, nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: .35em;
+}
+
 nav a[aria-current="page"] { font-weight: 700; }
-main { padding-block: 2rem 4rem; }
-footer { border-top: 1px solid; }
-.skip { position: absolute; transform: translateY(-150%); }
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+
+main { padding-block: clamp(2.5rem, 8vw, 6rem); }
+
+h1, h2 {
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  line-height: 1.15;
+}
+
+h1 {
+  margin-block: 0 1rem;
+  font-size: clamp(2.1rem, 5vw, 4rem);
+  overflow-wrap: anywhere;
+}
+
+h2 { font-size: clamp(1.35rem, 3vw, 1.8rem); }
+main p, main ul { max-width: 62ch; }
+main > p:first-of-type, footer { color: var(--muted); }
+
+main section {
+  max-width: 46rem;
+  margin-top: 2rem;
+  padding: clamp(1rem, 4vw, 2rem);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: .75rem;
+}
+
+main section > :first-child { margin-top: 0; }
+main section > :last-child { margin-bottom: 0; }
+footer { border-top: 1px solid var(--border); }
+
+.skip {
+  position: absolute;
+  transform: translateY(-150%);
+  padding: .5rem 1rem;
+  background: var(--surface);
+}
+
 .skip:focus { transform: none; }
