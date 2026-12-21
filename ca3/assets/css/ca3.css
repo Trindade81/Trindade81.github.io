@@ -1,0 +1,196 @@
+@import url("custom.css");
+
+:root {
+  --bg: #0b0d10;
+  --surface: #171b20;
+  --surface2: #20262b;
+  --text: #e9edf0;
+  --muted: #b8c2c7;
+  --accent: #62e6b0;
+  --accent2: #9af0cd;
+  --line: #35443f;
+}
+body {
+  font-family: Inter, sans-serif;
+  background: radial-gradient(ellipse at 75% 0, #15231d, transparent 52%), var(--bg);
+}
+h1, h2, h3, .brand, .button { font-family: "Space Grotesk", sans-serif; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px; }
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  padding: 14px max(5%, calc((100% - var(--max)) / 2));
+  background: #0b0d10f5;
+}
+nav div { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+nav [aria-current] { text-decoration: underline; text-underline-offset: .4em; }
+.brand { display: inline-flex; align-items: center; gap: .65rem; color: var(--text); font-weight: 700; }
+[hidden] { display: none !important; }
+.shell { width: min(90%, var(--max)); margin: 0 auto; padding: 54px 0 80px; min-height: 65vh; }
+.shell section + section { margin-top: 56px; }
+.feature {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  align-items: center;
+  gap: 28px;
+  padding: 24px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: 12px;
+}
+.feature img { display: block; width: 100%; border-radius: 8px; }
+footer { padding-inline: 5%; }
+.opening { position: relative; isolation: isolate; display: grid; align-items: end; min-height: 100svh; overflow: hidden; background: var(--bg); }
+.opening video { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.opening::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(0deg, #080e16f5, transparent 72%);
+}
+.opening-brand { position: absolute; left: 5%; top: 24px; }
+.opening-copy { padding: 110px 5% max(66px, 8vh); }
+.opening-copy h1 { font-size: clamp(3.2rem, 9vw, 8rem); margin: 0; line-height: .88; }
+.opening-copy p { margin: 1.25rem 0; }
+.opening.is-ready .button { box-shadow: 0 0 22px #62e6b059; }
+.opening.is-entering .opening-copy, .opening.is-entering .opening-brand { visibility: hidden; }
+#access {
+  position: absolute;
+  inset: auto auto 15% 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  min-width: max-content;
+  padding: .6rem 1rem;
+  background: #081719ed;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+#skip-intro, #pause-intro {
+  position: absolute;
+  right: 5%;
+  bottom: 20px;
+  color: var(--text);
+  background: #0b0d10eb;
+  border: 1px solid var(--line);
+  padding: .5rem .85rem;
+  border-radius: 6px;
+  font: inherit;
+}
+@media (max-width: 650px) {
+  .feature { grid-template-columns: 1fr; }
+  .opening video { object-position: 54% center; }
+}
+
+body.with-network { position: relative; isolation: isolate; }
+.network {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+  color: var(--accent);
+  font: 500 13px/1.35 ui-monospace, monospace;
+  mask-image: linear-gradient(90deg, #000 0%, #0009 12%, #0004 27%, #0003 50%, #0004 73%, #0009 88%, #000 100%);
+}
+.network span {
+  position: absolute;
+  top: 0;
+  left: var(--column);
+  width: 1ch;
+  text-align: center;
+  opacity: .48;
+  mask-image: linear-gradient(transparent, #0006 38%, #000 96%);
+  text-shadow: 0 0 8px #62e6b066;
+  animation: matrix-fall var(--speed) var(--phase) linear infinite;
+}
+@keyframes matrix-fall {
+  from { transform: translateY(-100%); }
+  to { transform: translateY(100vh); }
+}
+@media (max-width: 650px) {
+  .network span:nth-child(even) { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .network span { animation: none; opacity: .22; }
+  .network span:nth-child(3n+1) { top: 12%; }
+  .network span:nth-child(3n+2) { top: 43%; }
+  .network span:nth-child(3n) { top: 67%; }
+}
+.learn-more {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  min-height: 44px;
+  padding: .5rem .85rem;
+  border: 1px solid #62e6b066;
+  border-radius: 6px;
+  color: var(--accent2);
+  font-weight: 600;
+  transition: background-color .18s ease, border-color .18s ease, box-shadow .18s ease;
+}
+.learn-more span { transition: transform .18s ease; }
+.learn-more:is(:hover, :focus-visible, :active) {
+  border-color: var(--accent);
+  background: #62e6b018;
+  box-shadow: 0 0 14px #62e6b044;
+  color: var(--text);
+  text-decoration: none;
+}
+.learn-more:is(:hover, :focus-visible, :active) span { transform: translateX(4px); }
+@media (prefers-reduced-motion: reduce) {
+  .learn-more, .learn-more span { transition: none; }
+  .learn-more:is(:hover, :focus-visible, :active) span { transform: none; }
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr minmax(0, 480px);
+  align-items: center;
+  gap: clamp(24px, 5vw, 72px);
+}
+.contact-portrait {
+  aspect-ratio: 1;
+  background: #171b20 url("../img/contact-poses.webp") 100% center / 300% 100% no-repeat;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .contact-portrait { animation: contact-poses 1.65s step-end both; }
+}
+@keyframes contact-poses {
+  0% { background-position: 0% center; }
+  36% { background-position: 50% center; }
+  68% { background-position: 100% center; }
+  to { background-position: 100% center; }
+}
+@media (max-width: 700px) {
+  .contact-layout { grid-template-columns: 1fr; }
+  .contact-portrait { width: min(100%, 480px); }
+}
+
+nav div { gap: 4px; }
+nav .nav-action {
+  gap: .45rem;
+  padding-inline: .65rem;
+  border-color: transparent;
+  white-space: nowrap;
+}
+nav .nav-action span {
+  opacity: 0;
+  transition: opacity .18s ease, transform .18s ease;
+}
+nav .nav-action:is(:hover, :focus-visible, :active) span { opacity: 1; }
+nav .nav-action[aria-current] {
+  border-color: #62e6b066;
+  text-decoration: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  nav .nav-action span { transition: none; }
+}

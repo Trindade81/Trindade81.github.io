@@ -1,50 +1,41 @@
 <!doctype html>
-<html lang="en-GB">
+<html lang="en-IE">
 <head>
   <!-- Rafael Siqueira Trindade 78358 -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="I’m a Computer Science student at Dorset College in Dublin with a strong interest in cybersecurity.">
-  <title>Rafael Siqueira Trindade | CA3 Portfolio</title>
+  <title>Home | Rafael Trindade</title>
+  <link rel="icon" href="assets/img/favicons/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicons/apple-touch-icon.png">
+  <link rel="manifest" href="assets/img/favicons/site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap">
-  <link rel="stylesheet" href="./assets/css/site.css">
-  <link rel="icon" href="./assets/img/brand/favicons/favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" sizes="16x16" href="./assets/img/brand/favicons/favicon-16x16.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/img/brand/favicons/favicon-32x32.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="./assets/img/brand/favicons/apple-touch-icon.png">
-  <link rel="manifest" href="./assets/img/brand/favicons/site.webmanifest">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/ca3.css">
+  <link rel="preload" href="assets/img/arrival.webp" as="image">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header>
-    <nav aria-label="Main navigation">
-      <a class="brand" href="./" aria-label="Rafael Trindade — Home">
-        <img src="./assets/img/brand/network-r.png" width="36" height="36" alt="">
-        <span>Rafael Trindade</span>
-      </a>
-      <a href="./" aria-current="page">Home</a>
-      <a href="./portfolio/">Portfolio</a>
-      <a href="./store/">Store</a>
-      <a href="./contact/">Contact</a>
-    </nav>
-  </header>
-  <main id="main">
-    <div class="home-hero">
-      <div>
-        <h1>Rafael Siqueira Trindade</h1>
-        <p class="hero-intro">I’m a Computer Science student at Dorset College in Dublin with a strong interest in cybersecurity.</p>
-        <a class="hero-action" href="portfolio/#santry-soc">Explore the Santry SOC project</a>
-      </div>
-      <figure class="hero-figure">
-        <img class="hero-image" src="assets/img/santry-soc-lab.webp" width="1440" height="810"
-             alt="Illustration of the Santry SOC home lab, with monitoring dashboards, a Raspberry Pi and a managed network switch."
-             fetchpriority="high">
-        <figcaption>Illustrative view of the Santry SOC home lab</figcaption>
-      </figure>
-    </div>
-  </main>
-  <footer><p>Rafael Siqueira Trindade</p></footer>
+
+<main class="opening" id="opening">
+  <video id="arrival" muted playsinline preload="auto" poster="assets/img/arrival.webp" aria-hidden="true">
+    <source src="assets/video/arrival.mp4" type="video/mp4">
+  </video>
+  <video id="entry" muted playsinline preload="none" poster="assets/img/room.webp" hidden aria-hidden="true">
+    <source src="assets/video/entry.mp4" type="video/mp4">
+  </video>
+  <a class="brand opening-brand" href="index.html"><img src="assets/img/brand/rafael-wordmark.png" width="200" height="40" alt="Rafael Trindade"></a>
+  <div class="opening-copy">
+    <h1>Rafael<br>Trindade</h1>
+    <p>Computing student · Cybersecurity and front-end development</p>
+    <a class="button" id="view-work" href="portfolio/index.html">View my work <span aria-hidden="true">→</span></a>
+  </div>
+  <p id="access" role="status" hidden>ACCESS GRANTED</p>
+  <a class="skip" id="skip-intro" href="portfolio/index.html" hidden>Skip intro</a>
+  <button id="pause-intro" type="button" hidden>Pause video</button>
+</main>
+<script src="assets/js/intro.js"></script>
+
 </body>
 </html>

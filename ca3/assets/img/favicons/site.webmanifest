@@ -1,6 +1,10 @@
 {
-  "name": "Rafael Trindade | CA3 Portfolio",
+  "name": "Rafael Trindade Portfolio",
   "short_name": "Rafael Trindade",
+  "start_url": "../../..",
+  "display": "browser",
+  "background_color": "#0b0d10",
+  "theme_color": "#0b0d10",
   "icons": [
     {
       "src": "android-chrome-192x192.png",

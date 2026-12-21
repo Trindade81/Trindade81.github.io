@@ -1,53 +1,57 @@
 <!doctype html>
-<html lang="en-GB">
+<html lang="en-IE">
 <head>
   <!-- Rafael Siqueira Trindade 78358 -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="My areas of study and practice.">
-  <title>Portfolio | CA3 Portfolio</title>
+  <title>Portfolio | Rafael Trindade</title>
+  <link rel="icon" href="../assets/img/favicons/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/img/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/img/favicons/apple-touch-icon.png">
+  <link rel="manifest" href="../assets/img/favicons/site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap">
-  <link rel="stylesheet" href="../assets/css/site.css">
-  <link rel="icon" href="../assets/img/brand/favicons/favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" sizes="16x16" href="../assets/img/brand/favicons/favicon-16x16.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/brand/favicons/favicon-32x32.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="../assets/img/brand/favicons/apple-touch-icon.png">
-  <link rel="manifest" href="../assets/img/brand/favicons/site.webmanifest">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
+  <link rel="stylesheet" href="../assets/css/ca3.css">
 </head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header>
-    <nav aria-label="Main navigation">
-      <a class="brand" href="../" aria-label="Rafael Trindade — Home">
-        <img src="../assets/img/brand/network-r.png" width="36" height="36" alt="">
-        <span>Rafael Trindade</span>
-      </a>
-      <a href="../">Home</a>
-      <a href="../portfolio/" aria-current="page">Portfolio</a>
-      <a href="../store/">Store</a>
-      <a href="../contact/">Contact</a>
-    </nav>
-  </header>
-  <main id="main">
-    <h1>Portfolio</h1>
-    <p>Projects and areas of study in cybersecurity, networking and front-end development.</p>
-    <section aria-labelledby="santry-soc">
-      <h2 id="santry-soc">Santry SOC</h2>
-      <p>I built a home Security Operations Centre (SOC) to practise network and host monitoring, alert triage and incident reporting.</p>
-      <h3>Lab components</h3>
-      <ul>
-        <li><strong>Compute and virtualisation:</strong> A Fedora desktop with Proxmox on a separate disk hosts Windows 11 and Kali Linux virtual machines.</li>
-        <li><strong>Network monitoring:</strong> Suricata runs as a passive intrusion detection system on a Raspberry Pi 5. A TP-Link TL-SG108E managed switch mirrors traffic to the sensor.</li>
-        <li><strong>SIEM and remote access:</strong> Wazuh runs on an Ubuntu 24.04 cloud VPS. I access it over a private Tailscale network.</li>
-        <li><strong>Detection testing:</strong> A separate Kali Linux laptop simulates security events within the lab. My incident reports and playbooks include INC-0001, an investigation of SSH brute-force activity.</li>
-        <li><strong>Dashboard:</strong> A customised Santry SOC dashboard based on a purchased template currently displays simulated data.</li>
-      </ul>
-      <p><a href="https://github.com/Trindade81/santry-soc">View Santry SOC on GitHub</a></p>
-    </section>
-    <section><h2>Cyber security</h2><p>Security monitoring, incident triage and defensive practices.</p><h2>Networking</h2><p>Network design, addressing and connectivity.</p><h2>Front-end development</h2><p>Accessible web pages built with HTML and CSS.</p></section>
-  </main>
-  <footer><p>Rafael Siqueira Trindade</p></footer>
+<body class="with-network">
+<div class="network" aria-hidden="true">
+  <span style="--column:2.0%;--speed:23s;--phase:-2s">6<br>4<br>9<br>5<br>T<br>6<br>2<br>D<br>D<br>3<br>S<br>H<br>P<br>S<br>S<br>2<br>6<br>5<br>X<br>X<br>T<br>T</span>
+  <span style="--column:7.6%;--speed:23s;--phase:-17s">1<br>M<br>X<br>D<br>W<br>M<br>F<br>H<br>M<br>7<br>2<br>W<br>1<br>P<br>0<br>N<br>7<br>7<br>W<br>F<br>9<br>2</span>
+  <span style="--column:13.2%;--speed:14s;--phase:-7s">3<br>N<br>X<br>8<br>2<br>3<br>K<br>0<br>4<br>6<br>A<br>H<br>0<br>A<br>A<br>A<br>6<br>A<br>T<br>E<br>K<br>P</span>
+  <span style="--column:18.8%;--speed:18s;--phase:-6s">W<br>A<br>D<br>R<br>K<br>6<br>T<br>3<br>5<br>N<br>F<br>R<br>S<br>0<br>X<br>8<br>7<br>P<br>0<br>K<br>E<br>E</span>
+  <span style="--column:24.4%;--speed:18s;--phase:-6s">S<br>7<br>E<br>N<br>4<br>T<br>D<br>E<br>7<br>S<br>T<br>P<br>X<br>3<br>1<br>A<br>X<br>M<br>W<br>6<br>R<br>E</span>
+  <span style="--column:30.0%;--speed:20s;--phase:-6s">1<br>6<br>X<br>0<br>0<br>F<br>4<br>M<br>0<br>F<br>H<br>6<br>4<br>6<br>4<br>E<br>2<br>W<br>4<br>4<br>0<br>8</span>
+  <span style="--column:35.6%;--speed:21s;--phase:-1s">8<br>M<br>2<br>0<br>7<br>8<br>N<br>P<br>9<br>X<br>E<br>9<br>5<br>R<br>W<br>M<br>3<br>6<br>0<br>8<br>6<br>7</span>
+  <span style="--column:41.2%;--speed:18s;--phase:-20s">2<br>9<br>7<br>S<br>R<br>2<br>W<br>2<br>W<br>R<br>A<br>A<br>R<br>0<br>3<br>4<br>S<br>M<br>P<br>P<br>N<br>A</span>
+  <span style="--column:46.8%;--speed:21s;--phase:-19s">4<br>N<br>0<br>6<br>S<br>D<br>2<br>7<br>A<br>3<br>F<br>D<br>P<br>W<br>9<br>R<br>4<br>T<br>F<br>9<br>4<br>S</span>
+  <span style="--column:52.4%;--speed:19s;--phase:-10s">2<br>N<br>H<br>9<br>T<br>2<br>X<br>4<br>6<br>A<br>F<br>6<br>R<br>T<br>E<br>P<br>M<br>P<br>T<br>F<br>8<br>P</span>
+  <span style="--column:58.0%;--speed:14s;--phase:-14s">8<br>H<br>T<br>0<br>F<br>8<br>K<br>E<br>H<br>T<br>E<br>W<br>R<br>R<br>W<br>8<br>6<br>4<br>1<br>6<br>X<br>7</span>
+  <span style="--column:63.6%;--speed:16s;--phase:-5s">W<br>K<br>5<br>5<br>9<br>X<br>2<br>1<br>4<br>E<br>2<br>F<br>T<br>W<br>M<br>S<br>R<br>3<br>5<br>8<br>M<br>2</span>
+  <span style="--column:69.2%;--speed:17s;--phase:-3s">9<br>3<br>N<br>S<br>X<br>K<br>N<br>T<br>T<br>M<br>K<br>S<br>R<br>R<br>M<br>A<br>P<br>T<br>1<br>4<br>8<br>W</span>
+  <span style="--column:74.8%;--speed:17s;--phase:-21s">7<br>T<br>2<br>9<br>P<br>E<br>R<br>X<br>7<br>P<br>5<br>9<br>X<br>2<br>0<br>4<br>2<br>8<br>K<br>2<br>X<br>S</span>
+  <span style="--column:80.4%;--speed:24s;--phase:-9s">8<br>S<br>N<br>2<br>3<br>5<br>H<br>S<br>A<br>0<br>W<br>8<br>6<br>3<br>9<br>X<br>E<br>7<br>5<br>7<br>1<br>6</span>
+  <span style="--column:86.0%;--speed:23s;--phase:-12s">X<br>7<br>M<br>6<br>K<br>0<br>R<br>9<br>S<br>8<br>8<br>9<br>2<br>T<br>2<br>X<br>P<br>P<br>7<br>E<br>9<br>2</span>
+  <span style="--column:91.6%;--speed:12s;--phase:-12s">3<br>T<br>7<br>P<br>F<br>7<br>5<br>D<br>M<br>X<br>5<br>8<br>5<br>P<br>3<br>S<br>8<br>N<br>2<br>2<br>X<br>7</span>
+  <span style="--column:97.2%;--speed:24s;--phase:-22s">K<br>W<br>P<br>K<br>S<br>W<br>F<br>8<br>E<br>P<br>T<br>7<br>5<br>8<br>4<br>X<br>5<br>R<br>2<br>8<br>A<br>7</span>
+</div>
+<nav aria-label="Main navigation"><a class="brand" href="../index.html"><img src="../assets/img/brand/rafael-wordmark.png" width="200" height="40" alt="Rafael Trindade"></a><div><a class="learn-more nav-action" href="../index.html">Home <span aria-hidden="true">→</span></a><a class="learn-more nav-action" href="../portfolio/index.html" aria-current="page">Portfolio <span aria-hidden="true">→</span></a><a class="learn-more nav-action" href="../contact/index.html">Contact <span aria-hidden="true">→</span></a><a class="learn-more nav-action" href="../store/index.html">Store <span aria-hidden="true">→</span></a></div></nav>
+<main class="shell">
+<h1>Portfolio</h1>
+<section class="feature" id="santry-soc">
+<div><h2>Santry SOC</h2><p>My home Security Operations Centre for practising defensive monitoring, alert triage and incident reporting.</p><a class="learn-more" href="https://github.com/Trindade81/santry-soc">View the Santry SOC project <span aria-hidden="true">→</span></a></div>
+<img src="../assets/img/room.webp" alt="Cinematic illustration of the Rafael SOC control room">
+</section>
+<section><h2>Front-end projects</h2><div class="grid">
+<article class="card"><img src="../assets/img/crypto-wallet.jpg" alt="Crypto wallet project"><div class="card-body"><span class="tag">HTML · CSS</span><h3>Crypto Wallet</h3><p>A dark-themed responsive page for a fictional crypto wallet.</p><a class="learn-more" href="../crypto-wallet/index.html">Learn more <span aria-hidden="true">→</span></a></div></article>
+<article class="card"><img src="../assets/img/fashion.jpg" alt="Fashion project"><div class="card-body"><span class="tag">HTML · CSS · Video</span><h3>Fashion</h3><p>A fashion retailer page with a looping background video.</p><a class="learn-more" href="../fashion/index.html">Learn more <span aria-hidden="true">→</span></a></div></article>
+<article class="card"><img src="../assets/img/smoothies.jpg" alt="Smoothies project"><div class="card-body"><span class="tag">HTML · CSS</span><h3>Smoothies</h3><p>A responsive page for a smoothie business.</p><a class="learn-more" href="../smoothies/index.html">Learn more <span aria-hidden="true">→</span></a></div></article>
+<article class="card"><img src="../assets/img/hero-gallery.jpg" alt="Hero gallery project"><div class="card-body"><span class="tag">Layout design</span><h3>Hero Block Gallery</h3><p>A collection of hero block layouts and image treatments.</p><a class="learn-more" href="../project-hero/index-1.html">Learn more <span aria-hidden="true">→</span></a></div></article>
+<article class="card"><img src="../assets/img/multi-column.jpg" alt="Multi-column project"><div class="card-body"><span class="tag">CSS Grid</span><h3>Multi-column Layouts</h3><p>Examples of multi-column layouts for different content.</p><a class="learn-more" href="../project-multi-column/index.html">Learn more <span aria-hidden="true">→</span></a></div></article>
+<article class="card"><img src="../store/assets/img/beautiful-web-design.png" alt="The Principles of Beautiful Web Design book cover"><div class="card-body"><span class="tag">HTML · CSS</span><h3>Amazon Book Store</h3><p>An online book store featuring four selected books about web design and development, with links to Amazon Ireland.</p><a class="learn-more" href="../store/index.html">Learn more <span aria-hidden="true">→</span></a></div></article>
+</div></section>
+</main>
+<footer>Rafael Trindade · Computing student in Dublin</footer>
 </body>
 </html>
